@@ -15,8 +15,6 @@ kubectl get pods
 
 Résultat : 4 pods en `Running` (2 `api-alpha`, 2 `api-beta`).
 
-Le problème est invisible à ce stade.
-
 ## Étape 2 : diagnostic
 
 ### Reproduire l'erreur
@@ -105,3 +103,5 @@ Après la correction, Beta répond (ce qui était impossible avant) et toutes le
 ## Difficultés rencontrées
 
 Je ne savais pas trop par où commencer. Le lab dit seulement qu'une requête sur deux échoue, et tous les Pods étaient en `Running`, donc rien ne signalait d'erreur.
+
+Utilisation de l’IA pour la mise en forme du compte rendu.
