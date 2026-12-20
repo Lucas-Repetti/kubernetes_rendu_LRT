@@ -178,7 +178,7 @@ java-api:single   b887878637aa        996MB          326MB
 | Multi-stage (JRE) | 517 Mo | 140 Mo |
 | Mono-stage (Maven + JDK) | 996 Mo | 326 Mo |
 
-L'image multi-stage est environ deux fois plus petite. L'image mono-stage embarque tout ce qui a servi à la construction : Maven, le JDK complet, les sources, le dossier `target` et le cache des dépendances. À l'exécution, seul le jar est utile. Le multi-stage garde uniquement le JRE et le jar, ce qui réduit la taille, le temps de téléchargement et la surface d'attaque (moins de logiciels installés dans l'image de production).
+L'image multi-stage est environ deux fois plus petite. L'image mono-stage embarque tout ce qui a servi à la construction : Maven, le JDK complet, les sources, le dossier `target` et le cache des dépendances. À l'exécution, seul le jar est utile. Le multi-stage garde uniquement le JRE et le jar, ce qui réduit la taille, le temps de téléchargement.
 
 ### Image sur Docker Hub
 
@@ -194,3 +194,5 @@ docker push lucasrt6/java-api:1.0
 Comprendre le multi-stage build.
 
 Comprendre le rôle du `Dockerfile.single`.
+
+Utilisation de l’IA pour la mise en forme du compte rendu.
